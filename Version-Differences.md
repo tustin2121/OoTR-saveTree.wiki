@@ -12,3 +12,6 @@ Day 1 patch.
 # 1.1.2
 Released Nov 25, 2026. Bug fixes:
 - (Official) Fixed an issue whee the event "Malon's Friend" could not be progressed. (Update fixes stuck saves.)
+- Fixed Jump Slash Cancels / Infinite Jumps
+- Fixed Actor Jump
+

@@ -5,6 +5,7 @@ Initial release. Version exclusive tricks/glitches:
 Day 1 patch.
 - Fixed Hookshot Storage (since it could cause the game to crash)
 - Made the block detection in Water Trial smaller to fix the skip. (Mostly confirmed)
+- Changed checks for when bombchu are allowed to be given to you? (unconfirmed)
 
 # 1.1.2
 Released Nov 25, 2026. Bug fixes:
